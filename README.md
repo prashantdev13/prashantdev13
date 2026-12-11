@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**prashantdev13/prashantdev13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Prashant ★
 
-Here are some ideas to get you started:
+### HTML basics · Kawaii & studio vibes · Building step by step
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+<br>
+
+> Keeping things simple and steady—practicing **HTML**, exploring clean studio and Japanese kawaii aesthetics, and setting up my profile first.
+
+<br>
+
+- 🌱 Currently learning & practicing **HTML**
+- ✨ Style vibe: Clean studio layouts + **Japanese Kawaii Anime** look
+- 📍 India
